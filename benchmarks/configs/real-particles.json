@@ -1,0 +1,74 @@
+{
+  "schema": "roi-campaign-v1",
+  "description": "Held-out complete ROIPART1 input; frozen 95-frame series sets lab lattice, 10keV/.5/4 and iteration/time provenance. Actual input SHA256 bound in campaign identity. Public input paths are relative to the repository; this changes the configuration identity.",
+  "tasks": [
+    {
+      "id": "real-particles-500-cpu",
+      "command": "particles",
+      "args": [
+        "--grid",
+        128,
+        "--input",
+        "data/particles_000500.bin",
+        "--variant",
+        "cpu",
+        "--repeats",
+        5,
+        "--warmup",
+        1
+      ],
+      "timeout_s": 900
+    },
+    {
+      "id": "real-particles-500-b2",
+      "command": "particles",
+      "args": [
+        "--grid",
+        128,
+        "--input",
+        "data/particles_000500.bin",
+        "--variant",
+        "b2",
+        "--repeats",
+        5,
+        "--warmup",
+        1
+      ],
+      "timeout_s": 900
+    },
+    {
+      "id": "real-particles-1000-cpu",
+      "command": "particles",
+      "args": [
+        "--grid",
+        128,
+        "--input",
+        "data/particles_001000.bin",
+        "--variant",
+        "cpu",
+        "--repeats",
+        5,
+        "--warmup",
+        1
+      ],
+      "timeout_s": 900
+    },
+    {
+      "id": "real-particles-1000-b2",
+      "command": "particles",
+      "args": [
+        "--grid",
+        128,
+        "--input",
+        "data/particles_001000.bin",
+        "--variant",
+        "b2",
+        "--repeats",
+        5,
+        "--warmup",
+        1
+      ],
+      "timeout_s": 900
+    }
+  ]
+}

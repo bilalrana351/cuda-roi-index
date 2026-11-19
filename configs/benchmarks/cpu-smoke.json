@@ -1,0 +1,51 @@
+{
+  "schema": "roi-campaign-v1",
+  "description": "CPU-only bounded correctness and runner checks.",
+  "tasks": [
+    {
+      "id": "cpu-100",
+      "command": "sequence",
+      "args": [
+        "--grid",
+        16,
+        "--frames",
+        100,
+        "--repeats",
+        1
+      ],
+      "timeout_s": 90
+    },
+    {
+      "id": "cpu-queries",
+      "command": "queries",
+      "args": [
+        "--grid",
+        16,
+        "--case",
+        "hole",
+        "--variant",
+        "cpu",
+        "--repeats",
+        5
+      ],
+      "timeout_s": 90
+    },
+    {
+      "id": "cpu-temporal",
+      "command": "temporal",
+      "args": [
+        "--grid",
+        16,
+        "--case",
+        "merge_split",
+        "--variant",
+        "cpu",
+        "--frames",
+        24,
+        "--repeats",
+        1
+      ],
+      "timeout_s": 90
+    }
+  ]
+}

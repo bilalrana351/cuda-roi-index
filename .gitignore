@@ -1,0 +1,66 @@
+# Local build products and environments.
+/build*/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+CMakeUserPresets.json
+
+# Credentials and machine-specific editor settings.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.vscode/
+.idea/
+.DS_Store
+
+# Private project history, original brief, operations and distribution wrappers.
+/.publication-private/
+/PROJECT_PLAN.md
+/docs/*
+!/docs/public/
+!/docs/public/**
+/results/
+/downloads/
+/work/
+/data/
+/report/
+/presentation/
+/configs/benchmarks/final/
+
+# Internal historical publication pipeline; public paper/slides are under paper/.
+/analysis/publication-selection.json
+/scripts/publication_figures.py
+/scripts/submission_*.py
+/scripts/benchmark_final_controller.py
+/scripts/warpx_*.sh
+/scripts/warpx_process_check.py
+/scripts/warpx_provenance.py
+/scripts/warpx_report.py
+/scripts/warpx_verify_backup.py
+/tests/python/test_publication_*.py
+/tests/python/test_submission_evidence.py
+/tests/python/test_final_document_footer.py
+
+# Large inputs and outputs are generated locally, not versioned here.
+*.h5
+*.hdf5
+*.npz
+*.bin
+*.counts
+*.records
+*.sqlite*
+*.partial
+*.zip
+*.tar.gz
+
+# Historical remote validation wrappers; use the documented CMake/CTest commands.
+/scripts/*_validate.sh

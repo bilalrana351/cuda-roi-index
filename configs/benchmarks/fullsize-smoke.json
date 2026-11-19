@@ -1,0 +1,122 @@
+{
+  "schema": "roi-campaign-v1",
+  "description": "Selected fullsize concurrent correctness smoke, never a final measurement.",
+  "tasks": [
+    {
+      "id": "g128-cpu",
+      "command": "sequence",
+      "args": [
+        "--grid",
+        128,
+        "--frames",
+        3,
+        "--repeats",
+        1,
+        "--variant",
+        "cpu",
+        "--occupancy",
+        0.2,
+        "--delta",
+        0.001
+      ],
+      "timeout_s": 90
+    },
+    {
+      "id": "g128-b2",
+      "command": "sequence",
+      "args": [
+        "--grid",
+        128,
+        "--frames",
+        3,
+        "--repeats",
+        1,
+        "--variant",
+        "b2",
+        "--occupancy",
+        0.2,
+        "--delta",
+        0.001
+      ],
+      "timeout_s": 90
+    },
+    {
+      "id": "g128-b3-full",
+      "command": "sequence",
+      "args": [
+        "--grid",
+        128,
+        "--frames",
+        3,
+        "--repeats",
+        1,
+        "--variant",
+        "b3-full",
+        "--occupancy",
+        0.2,
+        "--delta",
+        0.001
+      ],
+      "timeout_s": 90
+    },
+    {
+      "id": "g128-repair",
+      "command": "sequence",
+      "args": [
+        "--grid",
+        128,
+        "--frames",
+        3,
+        "--repeats",
+        1,
+        "--variant",
+        "repair",
+        "--occupancy",
+        0.2,
+        "--delta",
+        0.001
+      ],
+      "timeout_s": 90
+    },
+    {
+      "id": "g128-bridge",
+      "command": "sequence",
+      "args": [
+        "--grid",
+        128,
+        "--frames",
+        3,
+        "--repeats",
+        1,
+        "--variant",
+        "repair",
+        "--case",
+        "bridge"
+      ],
+      "timeout_s": 90
+    },
+    {
+      "id": "g128-cache-five-percent",
+      "command": "cache",
+      "args": [
+        "--grid",
+        128,
+        "--frames",
+        2,
+        "--repeats",
+        1,
+        "--variant",
+        "lru",
+        "--budget",
+        0.05,
+        "--case",
+        "bridge",
+        "--trace",
+        "update",
+        "--requests",
+        0
+      ],
+      "timeout_s": 90
+    }
+  ]
+}

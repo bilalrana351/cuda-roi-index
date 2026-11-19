@@ -1,0 +1,771 @@
+{
+  "schema": "roi-campaign-v1",
+  "description": "PROPOSED parent-launch matrix: Short construction microbenchmarks: 5 fresh-engine repeats following one disposable warmup.",
+  "tasks": [
+    {
+      "id": "construction-g32-compact-cpu",
+      "command": "construction",
+      "args": [
+        "--grid",
+        32,
+        "--case",
+        "compact",
+        "--variant",
+        "cpu",
+        "--repeats",
+        5,
+        "--warmup",
+        1
+      ],
+      "timeout_s": 300
+    },
+    {
+      "id": "construction-g32-compact-b2",
+      "command": "construction",
+      "args": [
+        "--grid",
+        32,
+        "--case",
+        "compact",
+        "--variant",
+        "b2",
+        "--repeats",
+        5,
+        "--warmup",
+        1
+      ],
+      "timeout_s": 300
+    },
+    {
+      "id": "construction-g32-compact-b3-full",
+      "command": "construction",
+      "args": [
+        "--grid",
+        32,
+        "--case",
+        "compact",
+        "--variant",
+        "b3-full",
+        "--repeats",
+        5,
+        "--warmup",
+        1
+      ],
+      "timeout_s": 300
+    },
+    {
+      "id": "construction-g32-fragmented-cpu",
+      "command": "construction",
+      "args": [
+        "--grid",
+        32,
+        "--case",
+        "fragmented",
+        "--variant",
+        "cpu",
+        "--repeats",
+        5,
+        "--warmup",
+        1
+      ],
+      "timeout_s": 300
+    },
+    {
+      "id": "construction-g32-fragmented-b2",
+      "command": "construction",
+      "args": [
+        "--grid",
+        32,
+        "--case",
+        "fragmented",
+        "--variant",
+        "b2",
+        "--repeats",
+        5,
+        "--warmup",
+        1
+      ],
+      "timeout_s": 300
+    },
+    {
+      "id": "construction-g32-fragmented-b3-full",
+      "command": "construction",
+      "args": [
+        "--grid",
+        32,
+        "--case",
+        "fragmented",
+        "--variant",
+        "b3-full",
+        "--repeats",
+        5,
+        "--warmup",
+        1
+      ],
+      "timeout_s": 300
+    },
+    {
+      "id": "construction-g32-filament-cpu",
+      "command": "construction",
+      "args": [
+        "--grid",
+        32,
+        "--case",
+        "filament",
+        "--variant",
+        "cpu",
+        "--repeats",
+        5,
+        "--warmup",
+        1
+      ],
+      "timeout_s": 300
+    },
+    {
+      "id": "construction-g32-filament-b2",
+      "command": "construction",
+      "args": [
+        "--grid",
+        32,
+        "--case",
+        "filament",
+        "--variant",
+        "b2",
+        "--repeats",
+        5,
+        "--warmup",
+        1
+      ],
+      "timeout_s": 300
+    },
+    {
+      "id": "construction-g32-filament-b3-full",
+      "command": "construction",
+      "args": [
+        "--grid",
+        32,
+        "--case",
+        "filament",
+        "--variant",
+        "b3-full",
+        "--repeats",
+        5,
+        "--warmup",
+        1
+      ],
+      "timeout_s": 300
+    },
+    {
+      "id": "construction-g32-empty-cpu",
+      "command": "construction",
+      "args": [
+        "--grid",
+        32,
+        "--case",
+        "empty",
+        "--variant",
+        "cpu",
+        "--repeats",
+        5,
+        "--warmup",
+        1
+      ],
+      "timeout_s": 300
+    },
+    {
+      "id": "construction-g32-empty-b2",
+      "command": "construction",
+      "args": [
+        "--grid",
+        32,
+        "--case",
+        "empty",
+        "--variant",
+        "b2",
+        "--repeats",
+        5,
+        "--warmup",
+        1
+      ],
+      "timeout_s": 300
+    },
+    {
+      "id": "construction-g32-empty-b3-full",
+      "command": "construction",
+      "args": [
+        "--grid",
+        32,
+        "--case",
+        "empty",
+        "--variant",
+        "b3-full",
+        "--repeats",
+        5,
+        "--warmup",
+        1
+      ],
+      "timeout_s": 300
+    },
+    {
+      "id": "construction-g32-full-cpu",
+      "command": "construction",
+      "args": [
+        "--grid",
+        32,
+        "--case",
+        "full",
+        "--variant",
+        "cpu",
+        "--repeats",
+        5,
+        "--warmup",
+        1
+      ],
+      "timeout_s": 300
+    },
+    {
+      "id": "construction-g32-full-b2",
+      "command": "construction",
+      "args": [
+        "--grid",
+        32,
+        "--case",
+        "full",
+        "--variant",
+        "b2",
+        "--repeats",
+        5,
+        "--warmup",
+        1
+      ],
+      "timeout_s": 300
+    },
+    {
+      "id": "construction-g32-full-b3-full",
+      "command": "construction",
+      "args": [
+        "--grid",
+        32,
+        "--case",
+        "full",
+        "--variant",
+        "b3-full",
+        "--repeats",
+        5,
+        "--warmup",
+        1
+      ],
+      "timeout_s": 300
+    },
+    {
+      "id": "construction-g64-compact-cpu",
+      "command": "construction",
+      "args": [
+        "--grid",
+        64,
+        "--case",
+        "compact",
+        "--variant",
+        "cpu",
+        "--repeats",
+        5,
+        "--warmup",
+        1
+      ],
+      "timeout_s": 300
+    },
+    {
+      "id": "construction-g64-compact-b2",
+      "command": "construction",
+      "args": [
+        "--grid",
+        64,
+        "--case",
+        "compact",
+        "--variant",
+        "b2",
+        "--repeats",
+        5,
+        "--warmup",
+        1
+      ],
+      "timeout_s": 300
+    },
+    {
+      "id": "construction-g64-compact-b3-full",
+      "command": "construction",
+      "args": [
+        "--grid",
+        64,
+        "--case",
+        "compact",
+        "--variant",
+        "b3-full",
+        "--repeats",
+        5,
+        "--warmup",
+        1
+      ],
+      "timeout_s": 300
+    },
+    {
+      "id": "construction-g64-fragmented-cpu",
+      "command": "construction",
+      "args": [
+        "--grid",
+        64,
+        "--case",
+        "fragmented",
+        "--variant",
+        "cpu",
+        "--repeats",
+        5,
+        "--warmup",
+        1
+      ],
+      "timeout_s": 300
+    },
+    {
+      "id": "construction-g64-fragmented-b2",
+      "command": "construction",
+      "args": [
+        "--grid",
+        64,
+        "--case",
+        "fragmented",
+        "--variant",
+        "b2",
+        "--repeats",
+        5,
+        "--warmup",
+        1
+      ],
+      "timeout_s": 300
+    },
+    {
+      "id": "construction-g64-fragmented-b3-full",
+      "command": "construction",
+      "args": [
+        "--grid",
+        64,
+        "--case",
+        "fragmented",
+        "--variant",
+        "b3-full",
+        "--repeats",
+        5,
+        "--warmup",
+        1
+      ],
+      "timeout_s": 300
+    },
+    {
+      "id": "construction-g64-filament-cpu",
+      "command": "construction",
+      "args": [
+        "--grid",
+        64,
+        "--case",
+        "filament",
+        "--variant",
+        "cpu",
+        "--repeats",
+        5,
+        "--warmup",
+        1
+      ],
+      "timeout_s": 300
+    },
+    {
+      "id": "construction-g64-filament-b2",
+      "command": "construction",
+      "args": [
+        "--grid",
+        64,
+        "--case",
+        "filament",
+        "--variant",
+        "b2",
+        "--repeats",
+        5,
+        "--warmup",
+        1
+      ],
+      "timeout_s": 300
+    },
+    {
+      "id": "construction-g64-filament-b3-full",
+      "command": "construction",
+      "args": [
+        "--grid",
+        64,
+        "--case",
+        "filament",
+        "--variant",
+        "b3-full",
+        "--repeats",
+        5,
+        "--warmup",
+        1
+      ],
+      "timeout_s": 300
+    },
+    {
+      "id": "construction-g64-empty-cpu",
+      "command": "construction",
+      "args": [
+        "--grid",
+        64,
+        "--case",
+        "empty",
+        "--variant",
+        "cpu",
+        "--repeats",
+        5,
+        "--warmup",
+        1
+      ],
+      "timeout_s": 300
+    },
+    {
+      "id": "construction-g64-empty-b2",
+      "command": "construction",
+      "args": [
+        "--grid",
+        64,
+        "--case",
+        "empty",
+        "--variant",
+        "b2",
+        "--repeats",
+        5,
+        "--warmup",
+        1
+      ],
+      "timeout_s": 300
+    },
+    {
+      "id": "construction-g64-empty-b3-full",
+      "command": "construction",
+      "args": [
+        "--grid",
+        64,
+        "--case",
+        "empty",
+        "--variant",
+        "b3-full",
+        "--repeats",
+        5,
+        "--warmup",
+        1
+      ],
+      "timeout_s": 300
+    },
+    {
+      "id": "construction-g64-full-cpu",
+      "command": "construction",
+      "args": [
+        "--grid",
+        64,
+        "--case",
+        "full",
+        "--variant",
+        "cpu",
+        "--repeats",
+        5,
+        "--warmup",
+        1
+      ],
+      "timeout_s": 300
+    },
+    {
+      "id": "construction-g64-full-b2",
+      "command": "construction",
+      "args": [
+        "--grid",
+        64,
+        "--case",
+        "full",
+        "--variant",
+        "b2",
+        "--repeats",
+        5,
+        "--warmup",
+        1
+      ],
+      "timeout_s": 300
+    },
+    {
+      "id": "construction-g64-full-b3-full",
+      "command": "construction",
+      "args": [
+        "--grid",
+        64,
+        "--case",
+        "full",
+        "--variant",
+        "b3-full",
+        "--repeats",
+        5,
+        "--warmup",
+        1
+      ],
+      "timeout_s": 300
+    },
+    {
+      "id": "construction-g128-compact-cpu",
+      "command": "construction",
+      "args": [
+        "--grid",
+        128,
+        "--case",
+        "compact",
+        "--variant",
+        "cpu",
+        "--repeats",
+        5,
+        "--warmup",
+        1
+      ],
+      "timeout_s": 300
+    },
+    {
+      "id": "construction-g128-compact-b2",
+      "command": "construction",
+      "args": [
+        "--grid",
+        128,
+        "--case",
+        "compact",
+        "--variant",
+        "b2",
+        "--repeats",
+        5,
+        "--warmup",
+        1
+      ],
+      "timeout_s": 300
+    },
+    {
+      "id": "construction-g128-compact-b3-full",
+      "command": "construction",
+      "args": [
+        "--grid",
+        128,
+        "--case",
+        "compact",
+        "--variant",
+        "b3-full",
+        "--repeats",
+        5,
+        "--warmup",
+        1
+      ],
+      "timeout_s": 300
+    },
+    {
+      "id": "construction-g128-fragmented-cpu",
+      "command": "construction",
+      "args": [
+        "--grid",
+        128,
+        "--case",
+        "fragmented",
+        "--variant",
+        "cpu",
+        "--repeats",
+        5,
+        "--warmup",
+        1
+      ],
+      "timeout_s": 300
+    },
+    {
+      "id": "construction-g128-fragmented-b2",
+      "command": "construction",
+      "args": [
+        "--grid",
+        128,
+        "--case",
+        "fragmented",
+        "--variant",
+        "b2",
+        "--repeats",
+        5,
+        "--warmup",
+        1
+      ],
+      "timeout_s": 300
+    },
+    {
+      "id": "construction-g128-fragmented-b3-full",
+      "command": "construction",
+      "args": [
+        "--grid",
+        128,
+        "--case",
+        "fragmented",
+        "--variant",
+        "b3-full",
+        "--repeats",
+        5,
+        "--warmup",
+        1
+      ],
+      "timeout_s": 300
+    },
+    {
+      "id": "construction-g128-filament-cpu",
+      "command": "construction",
+      "args": [
+        "--grid",
+        128,
+        "--case",
+        "filament",
+        "--variant",
+        "cpu",
+        "--repeats",
+        5,
+        "--warmup",
+        1
+      ],
+      "timeout_s": 300
+    },
+    {
+      "id": "construction-g128-filament-b2",
+      "command": "construction",
+      "args": [
+        "--grid",
+        128,
+        "--case",
+        "filament",
+        "--variant",
+        "b2",
+        "--repeats",
+        5,
+        "--warmup",
+        1
+      ],
+      "timeout_s": 300
+    },
+    {
+      "id": "construction-g128-filament-b3-full",
+      "command": "construction",
+      "args": [
+        "--grid",
+        128,
+        "--case",
+        "filament",
+        "--variant",
+        "b3-full",
+        "--repeats",
+        5,
+        "--warmup",
+        1
+      ],
+      "timeout_s": 300
+    },
+    {
+      "id": "construction-g128-empty-cpu",
+      "command": "construction",
+      "args": [
+        "--grid",
+        128,
+        "--case",
+        "empty",
+        "--variant",
+        "cpu",
+        "--repeats",
+        5,
+        "--warmup",
+        1
+      ],
+      "timeout_s": 300
+    },
+    {
+      "id": "construction-g128-empty-b2",
+      "command": "construction",
+      "args": [
+        "--grid",
+        128,
+        "--case",
+        "empty",
+        "--variant",
+        "b2",
+        "--repeats",
+        5,
+        "--warmup",
+        1
+      ],
+      "timeout_s": 300
+    },
+    {
+      "id": "construction-g128-empty-b3-full",
+      "command": "construction",
+      "args": [
+        "--grid",
+        128,
+        "--case",
+        "empty",
+        "--variant",
+        "b3-full",
+        "--repeats",
+        5,
+        "--warmup",
+        1
+      ],
+      "timeout_s": 300
+    },
+    {
+      "id": "construction-g128-full-cpu",
+      "command": "construction",
+      "args": [
+        "--grid",
+        128,
+        "--case",
+        "full",
+        "--variant",
+        "cpu",
+        "--repeats",
+        5,
+        "--warmup",
+        1
+      ],
+      "timeout_s": 300
+    },
+    {
+      "id": "construction-g128-full-b2",
+      "command": "construction",
+      "args": [
+        "--grid",
+        128,
+        "--case",
+        "full",
+        "--variant",
+        "b2",
+        "--repeats",
+        5,
+        "--warmup",
+        1
+      ],
+      "timeout_s": 300
+    },
+    {
+      "id": "construction-g128-full-b3-full",
+      "command": "construction",
+      "args": [
+        "--grid",
+        128,
+        "--case",
+        "full",
+        "--variant",
+        "b3-full",
+        "--repeats",
+        5,
+        "--warmup",
+        1
+      ],
+      "timeout_s": 300
+    }
+  ]
+}

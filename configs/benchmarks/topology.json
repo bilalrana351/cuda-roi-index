@@ -1,0 +1,721 @@
+{
+  "schema": "roi-campaign-v1",
+  "description": "Geometry-specific rates are measured, never labeled controlled. Includes large-component single-bridge removal.",
+  "tasks": [
+    {
+      "id": "calibrate",
+      "command": "calibrate",
+      "args": [
+        "--grid",
+        128,
+        "--frames",
+        12,
+        "--repeats",
+        1,
+        "--seed",
+        20261108,
+        "--pilot-seed",
+        940721,
+        "--threshold-file",
+        "{output}/threshold.txt"
+      ],
+      "timeout_s": 300
+    },
+    {
+      "id": "topology-moving-cpu",
+      "command": "sequence",
+      "args": [
+        "--grid",
+        128,
+        "--frames",
+        100,
+        "--repeats",
+        3,
+        "--case",
+        "moving",
+        "--variant",
+        "cpu"
+      ],
+      "timeout_s": 600
+    },
+    {
+      "id": "topology-moving-b2",
+      "command": "sequence",
+      "args": [
+        "--grid",
+        128,
+        "--frames",
+        100,
+        "--repeats",
+        3,
+        "--case",
+        "moving",
+        "--variant",
+        "b2"
+      ],
+      "timeout_s": 600
+    },
+    {
+      "id": "topology-moving-b3-full",
+      "command": "sequence",
+      "args": [
+        "--grid",
+        128,
+        "--frames",
+        100,
+        "--repeats",
+        3,
+        "--case",
+        "moving",
+        "--variant",
+        "b3-full"
+      ],
+      "timeout_s": 600
+    },
+    {
+      "id": "topology-moving-repair",
+      "command": "sequence",
+      "args": [
+        "--grid",
+        128,
+        "--frames",
+        100,
+        "--repeats",
+        3,
+        "--case",
+        "moving",
+        "--variant",
+        "repair"
+      ],
+      "timeout_s": 600
+    },
+    {
+      "id": "topology-moving-adaptive",
+      "command": "sequence",
+      "args": [
+        "--grid",
+        128,
+        "--frames",
+        100,
+        "--repeats",
+        3,
+        "--case",
+        "moving",
+        "--variant",
+        "adaptive",
+        "--threshold-file",
+        "{output}/threshold.txt"
+      ],
+      "timeout_s": 600
+    },
+    {
+      "id": "topology-growth-cpu",
+      "command": "sequence",
+      "args": [
+        "--grid",
+        128,
+        "--frames",
+        100,
+        "--repeats",
+        3,
+        "--case",
+        "growth",
+        "--variant",
+        "cpu"
+      ],
+      "timeout_s": 600
+    },
+    {
+      "id": "topology-growth-b2",
+      "command": "sequence",
+      "args": [
+        "--grid",
+        128,
+        "--frames",
+        100,
+        "--repeats",
+        3,
+        "--case",
+        "growth",
+        "--variant",
+        "b2"
+      ],
+      "timeout_s": 600
+    },
+    {
+      "id": "topology-growth-b3-full",
+      "command": "sequence",
+      "args": [
+        "--grid",
+        128,
+        "--frames",
+        100,
+        "--repeats",
+        3,
+        "--case",
+        "growth",
+        "--variant",
+        "b3-full"
+      ],
+      "timeout_s": 600
+    },
+    {
+      "id": "topology-growth-repair",
+      "command": "sequence",
+      "args": [
+        "--grid",
+        128,
+        "--frames",
+        100,
+        "--repeats",
+        3,
+        "--case",
+        "growth",
+        "--variant",
+        "repair"
+      ],
+      "timeout_s": 600
+    },
+    {
+      "id": "topology-growth-adaptive",
+      "command": "sequence",
+      "args": [
+        "--grid",
+        128,
+        "--frames",
+        100,
+        "--repeats",
+        3,
+        "--case",
+        "growth",
+        "--variant",
+        "adaptive",
+        "--threshold-file",
+        "{output}/threshold.txt"
+      ],
+      "timeout_s": 600
+    },
+    {
+      "id": "topology-birth_death-cpu",
+      "command": "sequence",
+      "args": [
+        "--grid",
+        128,
+        "--frames",
+        100,
+        "--repeats",
+        3,
+        "--case",
+        "birth_death",
+        "--variant",
+        "cpu"
+      ],
+      "timeout_s": 600
+    },
+    {
+      "id": "topology-birth_death-b2",
+      "command": "sequence",
+      "args": [
+        "--grid",
+        128,
+        "--frames",
+        100,
+        "--repeats",
+        3,
+        "--case",
+        "birth_death",
+        "--variant",
+        "b2"
+      ],
+      "timeout_s": 600
+    },
+    {
+      "id": "topology-birth_death-b3-full",
+      "command": "sequence",
+      "args": [
+        "--grid",
+        128,
+        "--frames",
+        100,
+        "--repeats",
+        3,
+        "--case",
+        "birth_death",
+        "--variant",
+        "b3-full"
+      ],
+      "timeout_s": 600
+    },
+    {
+      "id": "topology-birth_death-repair",
+      "command": "sequence",
+      "args": [
+        "--grid",
+        128,
+        "--frames",
+        100,
+        "--repeats",
+        3,
+        "--case",
+        "birth_death",
+        "--variant",
+        "repair"
+      ],
+      "timeout_s": 600
+    },
+    {
+      "id": "topology-birth_death-adaptive",
+      "command": "sequence",
+      "args": [
+        "--grid",
+        128,
+        "--frames",
+        100,
+        "--repeats",
+        3,
+        "--case",
+        "birth_death",
+        "--variant",
+        "adaptive",
+        "--threshold-file",
+        "{output}/threshold.txt"
+      ],
+      "timeout_s": 600
+    },
+    {
+      "id": "topology-merge_split-cpu",
+      "command": "sequence",
+      "args": [
+        "--grid",
+        128,
+        "--frames",
+        100,
+        "--repeats",
+        3,
+        "--case",
+        "merge_split",
+        "--variant",
+        "cpu"
+      ],
+      "timeout_s": 600
+    },
+    {
+      "id": "topology-merge_split-b2",
+      "command": "sequence",
+      "args": [
+        "--grid",
+        128,
+        "--frames",
+        100,
+        "--repeats",
+        3,
+        "--case",
+        "merge_split",
+        "--variant",
+        "b2"
+      ],
+      "timeout_s": 600
+    },
+    {
+      "id": "topology-merge_split-b3-full",
+      "command": "sequence",
+      "args": [
+        "--grid",
+        128,
+        "--frames",
+        100,
+        "--repeats",
+        3,
+        "--case",
+        "merge_split",
+        "--variant",
+        "b3-full"
+      ],
+      "timeout_s": 600
+    },
+    {
+      "id": "topology-merge_split-repair",
+      "command": "sequence",
+      "args": [
+        "--grid",
+        128,
+        "--frames",
+        100,
+        "--repeats",
+        3,
+        "--case",
+        "merge_split",
+        "--variant",
+        "repair"
+      ],
+      "timeout_s": 600
+    },
+    {
+      "id": "topology-merge_split-adaptive",
+      "command": "sequence",
+      "args": [
+        "--grid",
+        128,
+        "--frames",
+        100,
+        "--repeats",
+        3,
+        "--case",
+        "merge_split",
+        "--variant",
+        "adaptive",
+        "--threshold-file",
+        "{output}/threshold.txt"
+      ],
+      "timeout_s": 600
+    },
+    {
+      "id": "topology-fragmented-cpu",
+      "command": "sequence",
+      "args": [
+        "--grid",
+        128,
+        "--frames",
+        100,
+        "--repeats",
+        3,
+        "--case",
+        "fragmented",
+        "--variant",
+        "cpu"
+      ],
+      "timeout_s": 600
+    },
+    {
+      "id": "topology-fragmented-b2",
+      "command": "sequence",
+      "args": [
+        "--grid",
+        128,
+        "--frames",
+        100,
+        "--repeats",
+        3,
+        "--case",
+        "fragmented",
+        "--variant",
+        "b2"
+      ],
+      "timeout_s": 600
+    },
+    {
+      "id": "topology-fragmented-b3-full",
+      "command": "sequence",
+      "args": [
+        "--grid",
+        128,
+        "--frames",
+        100,
+        "--repeats",
+        3,
+        "--case",
+        "fragmented",
+        "--variant",
+        "b3-full"
+      ],
+      "timeout_s": 600
+    },
+    {
+      "id": "topology-fragmented-repair",
+      "command": "sequence",
+      "args": [
+        "--grid",
+        128,
+        "--frames",
+        100,
+        "--repeats",
+        3,
+        "--case",
+        "fragmented",
+        "--variant",
+        "repair"
+      ],
+      "timeout_s": 600
+    },
+    {
+      "id": "topology-fragmented-adaptive",
+      "command": "sequence",
+      "args": [
+        "--grid",
+        128,
+        "--frames",
+        100,
+        "--repeats",
+        3,
+        "--case",
+        "fragmented",
+        "--variant",
+        "adaptive",
+        "--threshold-file",
+        "{output}/threshold.txt"
+      ],
+      "timeout_s": 600
+    },
+    {
+      "id": "topology-filament-cpu",
+      "command": "sequence",
+      "args": [
+        "--grid",
+        128,
+        "--frames",
+        100,
+        "--repeats",
+        3,
+        "--case",
+        "filament",
+        "--variant",
+        "cpu"
+      ],
+      "timeout_s": 600
+    },
+    {
+      "id": "topology-filament-b2",
+      "command": "sequence",
+      "args": [
+        "--grid",
+        128,
+        "--frames",
+        100,
+        "--repeats",
+        3,
+        "--case",
+        "filament",
+        "--variant",
+        "b2"
+      ],
+      "timeout_s": 600
+    },
+    {
+      "id": "topology-filament-b3-full",
+      "command": "sequence",
+      "args": [
+        "--grid",
+        128,
+        "--frames",
+        100,
+        "--repeats",
+        3,
+        "--case",
+        "filament",
+        "--variant",
+        "b3-full"
+      ],
+      "timeout_s": 600
+    },
+    {
+      "id": "topology-filament-repair",
+      "command": "sequence",
+      "args": [
+        "--grid",
+        128,
+        "--frames",
+        100,
+        "--repeats",
+        3,
+        "--case",
+        "filament",
+        "--variant",
+        "repair"
+      ],
+      "timeout_s": 600
+    },
+    {
+      "id": "topology-filament-adaptive",
+      "command": "sequence",
+      "args": [
+        "--grid",
+        128,
+        "--frames",
+        100,
+        "--repeats",
+        3,
+        "--case",
+        "filament",
+        "--variant",
+        "adaptive",
+        "--threshold-file",
+        "{output}/threshold.txt"
+      ],
+      "timeout_s": 600
+    },
+    {
+      "id": "topology-bridge-cpu",
+      "command": "sequence",
+      "args": [
+        "--grid",
+        128,
+        "--frames",
+        100,
+        "--repeats",
+        3,
+        "--case",
+        "bridge",
+        "--variant",
+        "cpu"
+      ],
+      "timeout_s": 600
+    },
+    {
+      "id": "topology-bridge-b2",
+      "command": "sequence",
+      "args": [
+        "--grid",
+        128,
+        "--frames",
+        100,
+        "--repeats",
+        3,
+        "--case",
+        "bridge",
+        "--variant",
+        "b2"
+      ],
+      "timeout_s": 600
+    },
+    {
+      "id": "topology-bridge-b3-full",
+      "command": "sequence",
+      "args": [
+        "--grid",
+        128,
+        "--frames",
+        100,
+        "--repeats",
+        3,
+        "--case",
+        "bridge",
+        "--variant",
+        "b3-full"
+      ],
+      "timeout_s": 600
+    },
+    {
+      "id": "topology-bridge-repair",
+      "command": "sequence",
+      "args": [
+        "--grid",
+        128,
+        "--frames",
+        100,
+        "--repeats",
+        3,
+        "--case",
+        "bridge",
+        "--variant",
+        "repair"
+      ],
+      "timeout_s": 600
+    },
+    {
+      "id": "topology-bridge-adaptive",
+      "command": "sequence",
+      "args": [
+        "--grid",
+        128,
+        "--frames",
+        100,
+        "--repeats",
+        3,
+        "--case",
+        "bridge",
+        "--variant",
+        "adaptive",
+        "--threshold-file",
+        "{output}/threshold.txt"
+      ],
+      "timeout_s": 600
+    },
+    {
+      "id": "topology-stats_only-cpu",
+      "command": "sequence",
+      "args": [
+        "--grid",
+        128,
+        "--frames",
+        100,
+        "--repeats",
+        3,
+        "--case",
+        "stats_only",
+        "--variant",
+        "cpu"
+      ],
+      "timeout_s": 600
+    },
+    {
+      "id": "topology-stats_only-b2",
+      "command": "sequence",
+      "args": [
+        "--grid",
+        128,
+        "--frames",
+        100,
+        "--repeats",
+        3,
+        "--case",
+        "stats_only",
+        "--variant",
+        "b2"
+      ],
+      "timeout_s": 600
+    },
+    {
+      "id": "topology-stats_only-b3-full",
+      "command": "sequence",
+      "args": [
+        "--grid",
+        128,
+        "--frames",
+        100,
+        "--repeats",
+        3,
+        "--case",
+        "stats_only",
+        "--variant",
+        "b3-full"
+      ],
+      "timeout_s": 600
+    },
+    {
+      "id": "topology-stats_only-repair",
+      "command": "sequence",
+      "args": [
+        "--grid",
+        128,
+        "--frames",
+        100,
+        "--repeats",
+        3,
+        "--case",
+        "stats_only",
+        "--variant",
+        "repair"
+      ],
+      "timeout_s": 600
+    },
+    {
+      "id": "topology-stats_only-adaptive",
+      "command": "sequence",
+      "args": [
+        "--grid",
+        128,
+        "--frames",
+        100,
+        "--repeats",
+        3,
+        "--case",
+        "stats_only",
+        "--variant",
+        "adaptive",
+        "--threshold-file",
+        "{output}/threshold.txt"
+      ],
+      "timeout_s": 600
+    }
+  ]
+}

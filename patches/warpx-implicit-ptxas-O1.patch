@@ -1,0 +1,11 @@
+diff --git a/Source/Particles/Pusher/CMakeLists.txt b/Source/Particles/Pusher/CMakeLists.txt
+index fe7486d..fbff0c8 100644
+--- a/Source/Particles/Pusher/CMakeLists.txt
++++ b/Source/Particles/Pusher/CMakeLists.txt
+@@ -5,3 +5,6 @@ foreach(D IN LISTS WarpX_DIMS)
+         ImplicitPushPX.cpp
+     )
+ endforeach()
++# ROI bounded compile recovery: only the implicit-pusher translation unit.
++set_source_files_properties(ImplicitPushPX.cpp TARGET_DIRECTORY lib_3d PROPERTIES
++    COMPILE_OPTIONS "$<$<COMPILE_LANGUAGE:CUDA>:-Xptxas=-O1>")

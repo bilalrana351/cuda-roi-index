@@ -1,0 +1,4 @@
+# Recorded data-reader versions; use a compatible Python 3.11 environment.
+numpy==2.2.6
+h5py==3.13.0
+openpmd-api==0.17.1

@@ -1,0 +1,14 @@
+{
+  "schema": "roi-particle-npz-v1",
+  "container": "NumPy NPZ; no pickle, no native C++ structs",
+  "fields": {
+    "position_m": {"dtype": "little-endian float64", "shape": ["N", 3], "axes": ["x", "y", "z"], "units": "m", "meaning": "position*unitSI + positionOffset*unitSI; fixed lab frame"},
+    "momentum_kg_m_s": {"dtype": "little-endian float64", "shape": ["N", 3], "axes": ["x", "y", "z"], "units": "kg m/s", "meaning": "single physical electron momentum; not gamma*v/c and not multiplied by macroparticle weight"},
+    "weighting": {"dtype": "little-endian float64", "shape": ["N"], "units": "dimensionless", "meaning": "represented electron multiplicity; retained, never used for count"},
+    "time_s": {"dtype": "little-endian float64", "shape": [], "units": "s"},
+    "iteration": {"dtype": "little-endian uint64", "shape": []}
+  },
+  "companion": "manifest.json: selected species, source hashes/paths, metadata, per-snapshot domain/time/count/distributions, one fixed lattice covering all domains",
+  "record_selection": "All records in selected electrons diagnostic, unfiltered; each contributes one count. Input diagnostic must attest no upstream filters.",
+  "scope": "Strict adapter for audited WarpX ED-PIC weighting conventions; rejects unsupported dimensions or weighting metadata. No C++ importer or temporal particle identity contract."
+}

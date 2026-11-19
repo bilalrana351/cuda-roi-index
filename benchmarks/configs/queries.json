@@ -1,0 +1,235 @@
+{
+  "schema": "roi-campaign-v1",
+  "description": "PROPOSED parent-launch matrix: Prepared CPU full/subwindow/directory vs GPU; separate validation/setup. Temporal checked CPU total, isolated overlap, GPU phases and multigeneration descendants.",
+  "tasks": [
+    {
+      "id": "queries-compact",
+      "command": "queries",
+      "args": [
+        "--grid",
+        128,
+        "--case",
+        "compact",
+        "--variant",
+        "all",
+        "--repeats",
+        5,
+        "--warmup",
+        1
+      ],
+      "timeout_s": 300
+    },
+    {
+      "id": "queries-empty",
+      "command": "queries",
+      "args": [
+        "--grid",
+        128,
+        "--case",
+        "empty",
+        "--variant",
+        "all",
+        "--repeats",
+        5,
+        "--warmup",
+        1
+      ],
+      "timeout_s": 300
+    },
+    {
+      "id": "queries-hole",
+      "command": "queries",
+      "args": [
+        "--grid",
+        128,
+        "--case",
+        "hole",
+        "--variant",
+        "all",
+        "--repeats",
+        5,
+        "--warmup",
+        1
+      ],
+      "timeout_s": 300
+    },
+    {
+      "id": "queries-fragmented",
+      "command": "queries",
+      "args": [
+        "--grid",
+        128,
+        "--case",
+        "fragmented",
+        "--variant",
+        "all",
+        "--repeats",
+        5,
+        "--warmup",
+        1
+      ],
+      "timeout_s": 300
+    },
+    {
+      "id": "temporal-moving",
+      "command": "temporal",
+      "args": [
+        "--grid",
+        128,
+        "--case",
+        "moving",
+        "--variant",
+        "all",
+        "--frames",
+        100,
+        "--repeats",
+        3
+      ],
+      "timeout_s": 600
+    },
+    {
+      "id": "temporal-merge_split",
+      "command": "temporal",
+      "args": [
+        "--grid",
+        128,
+        "--case",
+        "merge_split",
+        "--variant",
+        "all",
+        "--frames",
+        100,
+        "--repeats",
+        3
+      ],
+      "timeout_s": 600
+    },
+    {
+      "id": "temporal-birth_death",
+      "command": "temporal",
+      "args": [
+        "--grid",
+        128,
+        "--case",
+        "birth_death",
+        "--variant",
+        "all",
+        "--frames",
+        100,
+        "--repeats",
+        3
+      ],
+      "timeout_s": 600
+    },
+    {
+      "id": "temporal-bridge",
+      "command": "temporal",
+      "args": [
+        "--grid",
+        128,
+        "--case",
+        "bridge",
+        "--variant",
+        "all",
+        "--frames",
+        100,
+        "--repeats",
+        3
+      ],
+      "timeout_s": 600
+    },
+    {
+      "id": "queries-occupancy-1",
+      "command": "queries",
+      "args": [
+        "--grid",
+        128,
+        "--case",
+        "controlled",
+        "--variant",
+        "all",
+        "--repeats",
+        5,
+        "--warmup",
+        1,
+        "--occupancy",
+        0.01
+      ],
+      "timeout_s": 300
+    },
+    {
+      "id": "queries-occupancy-5",
+      "command": "queries",
+      "args": [
+        "--grid",
+        128,
+        "--case",
+        "controlled",
+        "--variant",
+        "all",
+        "--repeats",
+        5,
+        "--warmup",
+        1,
+        "--occupancy",
+        0.05
+      ],
+      "timeout_s": 300
+    },
+    {
+      "id": "queries-occupancy-10",
+      "command": "queries",
+      "args": [
+        "--grid",
+        128,
+        "--case",
+        "controlled",
+        "--variant",
+        "all",
+        "--repeats",
+        5,
+        "--warmup",
+        1,
+        "--occupancy",
+        0.1
+      ],
+      "timeout_s": 300
+    },
+    {
+      "id": "queries-occupancy-20",
+      "command": "queries",
+      "args": [
+        "--grid",
+        128,
+        "--case",
+        "controlled",
+        "--variant",
+        "all",
+        "--repeats",
+        5,
+        "--warmup",
+        1,
+        "--occupancy",
+        0.2
+      ],
+      "timeout_s": 300
+    },
+    {
+      "id": "queries-full",
+      "command": "queries",
+      "args": [
+        "--grid",
+        128,
+        "--case",
+        "full",
+        "--variant",
+        "all",
+        "--repeats",
+        5,
+        "--warmup",
+        1
+      ],
+      "timeout_s": 300
+    }
+  ]
+}

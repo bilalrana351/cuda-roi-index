@@ -1,0 +1,142 @@
+{
+  "schema": "roi-campaign-v1",
+  "description": "Generate SI records only on remote; every GPU timed frame also validates exact per-block count parity outside timing.",
+  "tasks": [
+    {
+      "id": "particles-1000000-cpu",
+      "command": "particles",
+      "args": [
+        "--grid",
+        128,
+        "--particles",
+        1000000,
+        "--variant",
+        "cpu",
+        "--repeats",
+        5,
+        "--warmup",
+        1
+      ],
+      "timeout_s": 900
+    },
+    {
+      "id": "particles-1000000-b2",
+      "command": "particles",
+      "args": [
+        "--grid",
+        128,
+        "--particles",
+        1000000,
+        "--variant",
+        "b2",
+        "--repeats",
+        5,
+        "--warmup",
+        1
+      ],
+      "timeout_s": 900
+    },
+    {
+      "id": "particles-5000000-cpu",
+      "command": "particles",
+      "args": [
+        "--grid",
+        128,
+        "--particles",
+        5000000,
+        "--variant",
+        "cpu",
+        "--repeats",
+        5,
+        "--warmup",
+        1
+      ],
+      "timeout_s": 900
+    },
+    {
+      "id": "particles-5000000-b2",
+      "command": "particles",
+      "args": [
+        "--grid",
+        128,
+        "--particles",
+        5000000,
+        "--variant",
+        "b2",
+        "--repeats",
+        5,
+        "--warmup",
+        1
+      ],
+      "timeout_s": 900
+    },
+    {
+      "id": "particles-10000000-cpu",
+      "command": "particles",
+      "args": [
+        "--grid",
+        128,
+        "--particles",
+        10000000,
+        "--variant",
+        "cpu",
+        "--repeats",
+        5,
+        "--warmup",
+        1
+      ],
+      "timeout_s": 900
+    },
+    {
+      "id": "particles-10000000-b2",
+      "command": "particles",
+      "args": [
+        "--grid",
+        128,
+        "--particles",
+        10000000,
+        "--variant",
+        "b2",
+        "--repeats",
+        5,
+        "--warmup",
+        1
+      ],
+      "timeout_s": 900
+    },
+    {
+      "id": "particles-20000000-cpu",
+      "command": "particles",
+      "args": [
+        "--grid",
+        128,
+        "--particles",
+        20000000,
+        "--variant",
+        "cpu",
+        "--repeats",
+        5,
+        "--warmup",
+        1
+      ],
+      "timeout_s": 900
+    },
+    {
+      "id": "particles-20000000-b2",
+      "command": "particles",
+      "args": [
+        "--grid",
+        128,
+        "--particles",
+        20000000,
+        "--variant",
+        "b2",
+        "--repeats",
+        5,
+        "--warmup",
+        1
+      ],
+      "timeout_s": 900
+    }
+  ]
+}

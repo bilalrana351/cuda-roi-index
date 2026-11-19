@@ -1,0 +1,528 @@
+{
+  "schema": "roi-campaign-v1",
+  "description": "Complete canonical summary series, all five tasks, separate lifetimes; --series required. Explicit time bounds may resume tasks. Selected ROIPART1 particles are separate --input commands.",
+  "tasks": [
+    {
+      "id": "calibrate",
+      "command": "calibrate",
+      "args": [
+        "--grid",
+        128,
+        "--frames",
+        12,
+        "--repeats",
+        1,
+        "--seed",
+        20261108,
+        "--pilot-seed",
+        940721,
+        "--threshold-file",
+        "{output}/threshold.txt"
+      ],
+      "timeout_s": 300
+    },
+    {
+      "id": "real-cpu",
+      "command": "real",
+      "args": [
+        "--variant",
+        "cpu",
+        "--repeats",
+        3
+      ],
+      "timeout_s": 900
+    },
+    {
+      "id": "real-b2",
+      "command": "real",
+      "args": [
+        "--variant",
+        "b2",
+        "--repeats",
+        3
+      ],
+      "timeout_s": 900
+    },
+    {
+      "id": "real-b3-full",
+      "command": "real",
+      "args": [
+        "--variant",
+        "b3-full",
+        "--repeats",
+        3
+      ],
+      "timeout_s": 900
+    },
+    {
+      "id": "real-repair",
+      "command": "real",
+      "args": [
+        "--variant",
+        "repair",
+        "--repeats",
+        3
+      ],
+      "timeout_s": 900
+    },
+    {
+      "id": "real-adaptive",
+      "command": "real",
+      "args": [
+        "--variant",
+        "adaptive",
+        "--repeats",
+        3,
+        "--threshold-file",
+        "{output}/threshold.txt"
+      ],
+      "timeout_s": 900
+    },
+    {
+      "id": "real-cache-5-lru-cold",
+      "command": "cache",
+      "args": [
+        "--variant",
+        "lru",
+        "--case",
+        "real",
+        "--repeats",
+        3,
+        "--budget",
+        0.05,
+        "--cache-state",
+        "cold",
+        "--trace",
+        "hot",
+        "--requests",
+        8
+      ],
+      "timeout_s": 900
+    },
+    {
+      "id": "real-cache-5-lru-warm",
+      "command": "cache",
+      "args": [
+        "--variant",
+        "lru",
+        "--case",
+        "real",
+        "--repeats",
+        3,
+        "--budget",
+        0.05,
+        "--cache-state",
+        "warm",
+        "--trace",
+        "hot",
+        "--requests",
+        8
+      ],
+      "timeout_s": 900
+    },
+    {
+      "id": "real-cache-5-activity-cold",
+      "command": "cache",
+      "args": [
+        "--variant",
+        "activity",
+        "--case",
+        "real",
+        "--repeats",
+        3,
+        "--budget",
+        0.05,
+        "--cache-state",
+        "cold",
+        "--trace",
+        "hot",
+        "--requests",
+        8
+      ],
+      "timeout_s": 900
+    },
+    {
+      "id": "real-cache-5-activity-warm",
+      "command": "cache",
+      "args": [
+        "--variant",
+        "activity",
+        "--case",
+        "real",
+        "--repeats",
+        3,
+        "--budget",
+        0.05,
+        "--cache-state",
+        "warm",
+        "--trace",
+        "hot",
+        "--requests",
+        8
+      ],
+      "timeout_s": 900
+    },
+    {
+      "id": "real-cache-10-lru-cold",
+      "command": "cache",
+      "args": [
+        "--variant",
+        "lru",
+        "--case",
+        "real",
+        "--repeats",
+        3,
+        "--budget",
+        0.1,
+        "--cache-state",
+        "cold",
+        "--trace",
+        "hot",
+        "--requests",
+        8
+      ],
+      "timeout_s": 900
+    },
+    {
+      "id": "real-cache-10-lru-warm",
+      "command": "cache",
+      "args": [
+        "--variant",
+        "lru",
+        "--case",
+        "real",
+        "--repeats",
+        3,
+        "--budget",
+        0.1,
+        "--cache-state",
+        "warm",
+        "--trace",
+        "hot",
+        "--requests",
+        8
+      ],
+      "timeout_s": 900
+    },
+    {
+      "id": "real-cache-10-activity-cold",
+      "command": "cache",
+      "args": [
+        "--variant",
+        "activity",
+        "--case",
+        "real",
+        "--repeats",
+        3,
+        "--budget",
+        0.1,
+        "--cache-state",
+        "cold",
+        "--trace",
+        "hot",
+        "--requests",
+        8
+      ],
+      "timeout_s": 900
+    },
+    {
+      "id": "real-cache-10-activity-warm",
+      "command": "cache",
+      "args": [
+        "--variant",
+        "activity",
+        "--case",
+        "real",
+        "--repeats",
+        3,
+        "--budget",
+        0.1,
+        "--cache-state",
+        "warm",
+        "--trace",
+        "hot",
+        "--requests",
+        8
+      ],
+      "timeout_s": 900
+    },
+    {
+      "id": "real-cache-25-lru-cold",
+      "command": "cache",
+      "args": [
+        "--variant",
+        "lru",
+        "--case",
+        "real",
+        "--repeats",
+        3,
+        "--budget",
+        0.25,
+        "--cache-state",
+        "cold",
+        "--trace",
+        "hot",
+        "--requests",
+        8
+      ],
+      "timeout_s": 900
+    },
+    {
+      "id": "real-cache-25-lru-warm",
+      "command": "cache",
+      "args": [
+        "--variant",
+        "lru",
+        "--case",
+        "real",
+        "--repeats",
+        3,
+        "--budget",
+        0.25,
+        "--cache-state",
+        "warm",
+        "--trace",
+        "hot",
+        "--requests",
+        8
+      ],
+      "timeout_s": 900
+    },
+    {
+      "id": "real-cache-25-activity-cold",
+      "command": "cache",
+      "args": [
+        "--variant",
+        "activity",
+        "--case",
+        "real",
+        "--repeats",
+        3,
+        "--budget",
+        0.25,
+        "--cache-state",
+        "cold",
+        "--trace",
+        "hot",
+        "--requests",
+        8
+      ],
+      "timeout_s": 900
+    },
+    {
+      "id": "real-cache-25-activity-warm",
+      "command": "cache",
+      "args": [
+        "--variant",
+        "activity",
+        "--case",
+        "real",
+        "--repeats",
+        3,
+        "--budget",
+        0.25,
+        "--cache-state",
+        "warm",
+        "--trace",
+        "hot",
+        "--requests",
+        8
+      ],
+      "timeout_s": 900
+    },
+    {
+      "id": "real-cache-50-lru-cold",
+      "command": "cache",
+      "args": [
+        "--variant",
+        "lru",
+        "--case",
+        "real",
+        "--repeats",
+        3,
+        "--budget",
+        0.5,
+        "--cache-state",
+        "cold",
+        "--trace",
+        "hot",
+        "--requests",
+        8
+      ],
+      "timeout_s": 900
+    },
+    {
+      "id": "real-cache-50-lru-warm",
+      "command": "cache",
+      "args": [
+        "--variant",
+        "lru",
+        "--case",
+        "real",
+        "--repeats",
+        3,
+        "--budget",
+        0.5,
+        "--cache-state",
+        "warm",
+        "--trace",
+        "hot",
+        "--requests",
+        8
+      ],
+      "timeout_s": 900
+    },
+    {
+      "id": "real-cache-50-activity-cold",
+      "command": "cache",
+      "args": [
+        "--variant",
+        "activity",
+        "--case",
+        "real",
+        "--repeats",
+        3,
+        "--budget",
+        0.5,
+        "--cache-state",
+        "cold",
+        "--trace",
+        "hot",
+        "--requests",
+        8
+      ],
+      "timeout_s": 900
+    },
+    {
+      "id": "real-cache-50-activity-warm",
+      "command": "cache",
+      "args": [
+        "--variant",
+        "activity",
+        "--case",
+        "real",
+        "--repeats",
+        3,
+        "--budget",
+        0.5,
+        "--cache-state",
+        "warm",
+        "--trace",
+        "hot",
+        "--requests",
+        8
+      ],
+      "timeout_s": 900
+    },
+    {
+      "id": "real-cache-100-lru-cold",
+      "command": "cache",
+      "args": [
+        "--variant",
+        "lru",
+        "--case",
+        "real",
+        "--repeats",
+        3,
+        "--budget",
+        1.0,
+        "--cache-state",
+        "cold",
+        "--trace",
+        "hot",
+        "--requests",
+        8
+      ],
+      "timeout_s": 900
+    },
+    {
+      "id": "real-cache-100-lru-warm",
+      "command": "cache",
+      "args": [
+        "--variant",
+        "lru",
+        "--case",
+        "real",
+        "--repeats",
+        3,
+        "--budget",
+        1.0,
+        "--cache-state",
+        "warm",
+        "--trace",
+        "hot",
+        "--requests",
+        8
+      ],
+      "timeout_s": 900
+    },
+    {
+      "id": "real-cache-100-activity-cold",
+      "command": "cache",
+      "args": [
+        "--variant",
+        "activity",
+        "--case",
+        "real",
+        "--repeats",
+        3,
+        "--budget",
+        1.0,
+        "--cache-state",
+        "cold",
+        "--trace",
+        "hot",
+        "--requests",
+        8
+      ],
+      "timeout_s": 900
+    },
+    {
+      "id": "real-cache-100-activity-warm",
+      "command": "cache",
+      "args": [
+        "--variant",
+        "activity",
+        "--case",
+        "real",
+        "--repeats",
+        3,
+        "--budget",
+        1.0,
+        "--cache-state",
+        "warm",
+        "--trace",
+        "hot",
+        "--requests",
+        8
+      ],
+      "timeout_s": 900
+    },
+    {
+      "id": "real-spatial",
+      "command": "queries",
+      "args": [
+        "--variant",
+        "all",
+        "--case",
+        "real",
+        "--repeats",
+        5
+      ],
+      "timeout_s": 300
+    },
+    {
+      "id": "real-temporal",
+      "command": "temporal",
+      "args": [
+        "--variant",
+        "all",
+        "--case",
+        "real",
+        "--repeats",
+        3
+      ],
+      "timeout_s": 900
+    }
+  ]
+}

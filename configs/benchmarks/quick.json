@@ -1,0 +1,275 @@
+{
+  "schema": "roi-campaign-v1",
+  "description": "Explicit bounded concurrent smoke: reduced grid/frames/repeats, never final campaign.",
+  "tasks": [
+    {
+      "id": "calibrate",
+      "command": "calibrate",
+      "args": [
+        "--grid",
+        16,
+        "--frames",
+        4,
+        "--repeats",
+        1,
+        "--threshold-file",
+        "{output}/threshold.txt"
+      ],
+      "timeout_s": 90
+    },
+    {
+      "id": "sequence-cpu",
+      "command": "sequence",
+      "args": [
+        "--grid",
+        16,
+        "--frames",
+        5,
+        "--repeats",
+        1,
+        "--variant",
+        "cpu"
+      ],
+      "timeout_s": 90
+    },
+    {
+      "id": "sequence-b2",
+      "command": "sequence",
+      "args": [
+        "--grid",
+        16,
+        "--frames",
+        5,
+        "--repeats",
+        1,
+        "--variant",
+        "b2"
+      ],
+      "timeout_s": 90
+    },
+    {
+      "id": "sequence-b3-full",
+      "command": "sequence",
+      "args": [
+        "--grid",
+        16,
+        "--frames",
+        5,
+        "--repeats",
+        1,
+        "--variant",
+        "b3-full"
+      ],
+      "timeout_s": 90
+    },
+    {
+      "id": "sequence-repair",
+      "command": "sequence",
+      "args": [
+        "--grid",
+        16,
+        "--frames",
+        5,
+        "--repeats",
+        1,
+        "--variant",
+        "repair"
+      ],
+      "timeout_s": 90
+    },
+    {
+      "id": "sequence-adaptive",
+      "command": "sequence",
+      "args": [
+        "--grid",
+        16,
+        "--frames",
+        5,
+        "--repeats",
+        1,
+        "--variant",
+        "adaptive",
+        "--threshold-file",
+        "{output}/threshold.txt"
+      ],
+      "timeout_s": 90
+    },
+    {
+      "id": "bridge-repair",
+      "command": "sequence",
+      "args": [
+        "--grid",
+        16,
+        "--case",
+        "bridge",
+        "--frames",
+        4,
+        "--repeats",
+        1,
+        "--variant",
+        "repair"
+      ],
+      "timeout_s": 90
+    },
+    {
+      "id": "filament-repair",
+      "command": "sequence",
+      "args": [
+        "--grid",
+        16,
+        "--case",
+        "filament",
+        "--frames",
+        12,
+        "--repeats",
+        1,
+        "--variant",
+        "repair"
+      ],
+      "timeout_s": 90
+    },
+    {
+      "id": "cache-lru-hot",
+      "command": "cache",
+      "args": [
+        "--grid",
+        16,
+        "--page",
+        4,
+        "--frames",
+        4,
+        "--repeats",
+        1,
+        "--requests",
+        8,
+        "--variant",
+        "lru",
+        "--case",
+        "hot_stats",
+        "--trace",
+        "hot"
+      ],
+      "timeout_s": 90
+    },
+    {
+      "id": "cache-lru-stream",
+      "command": "cache",
+      "args": [
+        "--grid",
+        16,
+        "--page",
+        4,
+        "--frames",
+        4,
+        "--repeats",
+        1,
+        "--requests",
+        8,
+        "--variant",
+        "lru",
+        "--case",
+        "hot_stats",
+        "--trace",
+        "stream"
+      ],
+      "timeout_s": 90
+    },
+    {
+      "id": "cache-activity-hot",
+      "command": "cache",
+      "args": [
+        "--grid",
+        16,
+        "--page",
+        4,
+        "--frames",
+        4,
+        "--repeats",
+        1,
+        "--requests",
+        8,
+        "--variant",
+        "activity",
+        "--case",
+        "hot_stats",
+        "--trace",
+        "hot"
+      ],
+      "timeout_s": 90
+    },
+    {
+      "id": "cache-activity-stream",
+      "command": "cache",
+      "args": [
+        "--grid",
+        16,
+        "--page",
+        4,
+        "--frames",
+        4,
+        "--repeats",
+        1,
+        "--requests",
+        8,
+        "--variant",
+        "activity",
+        "--case",
+        "hot_stats",
+        "--trace",
+        "stream"
+      ],
+      "timeout_s": 90
+    },
+    {
+      "id": "queries-hole",
+      "command": "queries",
+      "args": [
+        "--grid",
+        16,
+        "--case",
+        "hole",
+        "--variant",
+        "all",
+        "--repeats",
+        5,
+        "--warmup",
+        1
+      ],
+      "timeout_s": 90
+    },
+    {
+      "id": "temporal-split",
+      "command": "temporal",
+      "args": [
+        "--grid",
+        16,
+        "--case",
+        "merge_split",
+        "--variant",
+        "all",
+        "--frames",
+        12,
+        "--repeats",
+        1
+      ],
+      "timeout_s": 90
+    },
+    {
+      "id": "particles-small",
+      "command": "particles",
+      "args": [
+        "--grid",
+        16,
+        "--particles",
+        10000,
+        "--variant",
+        "b2",
+        "--repeats",
+        2,
+        "--warmup",
+        1
+      ],
+      "timeout_s": 90
+    }
+  ]
+}

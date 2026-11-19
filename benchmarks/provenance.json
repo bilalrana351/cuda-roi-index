@@ -1,0 +1,255 @@
+{
+  "schema": "cuda-roi-public-results-v1",
+  "export_operation": "Remove private absolute task paths and internal review-status column; preserve all other CSV cells and every row; recompress losslessly.",
+  "removed_columns": [
+    "task",
+    "evidence_status"
+  ],
+  "source_csv_gzip_sha256": "2deb4880a88e2d0f605d9c664b81cefd70bd25d2b02131339bc8ab19ffca2982",
+  "public_csv_gzip_sha256": "aa546711e34c1f8fd1eb8727e0569781483e38837728c9d80555eaafd1f7e9ae",
+  "summary_rows": 273831,
+  "historical_campaign": {
+    "tasks": 221,
+    "configuration_groups": 8,
+    "raw_rows": 195000,
+    "synthetic_frames": 100,
+    "real_frames": 95,
+    "original_frozen_source_inventory_sha256": "8fb4a716853b958f2c04f27e3109f6e4efc8822e874e59f5e92404d7d9b0b4f9",
+    "original_measured_binary_sha256": "bf98d7fc4af5118b7298ec563e7d5564c92ca1ff693447acc9d469ef5e914589",
+    "gpu": "NVIDIA RTX 3090",
+    "architecture": "SM86",
+    "cuda": "13.2.86",
+    "compiler": "GNU 13.3",
+    "libc": "glibc 2.39",
+    "clock_control": "unlocked",
+    "workload_order": "fixed"
+  },
+  "timing": "Synchronized public calls, host results/cleanup included; loading/generation, external correctness validation and later destruction excluded; internal intervals not additive.",
+  "repeats": "Construction: five fresh calls. Particles: five warmed independent API calls. Sequences: three independent resets, cold/steady separate. Spatial: five calls on one prepared handle, preparation separate.",
+  "original_report_sha256": "0c8a9b2614554d64d008ae589157da47bf576a9c560832f984e244782b7e5cdd",
+  "original_presentation_pdf_sha256": "35ed4bd1a39ed0d5f5997ef93b01d16a9f4b1236a3fd9aff427215240f82de2f",
+  "original_presentation_pptx_sha256": "49c9adea8bdb8970949c97c59a721daa4182a646db8be153cbdab636ab95c881",
+  "algorithm_source_sha256": {
+    "src/particle_io.cpp": "e43f012a10c2b10ed146b78c01793fe340becddba13b4c0e0386852ce2fe23c8",
+    "src/incremental.cu": "28611cc797259cd9e2a47724c81f0ddc11b13de6ba9663db928d2ef7dc427806",
+    "src/cache.cu": "71eb6a674f8e7db0d4c95f03df6577e95ab8a12a0ff92691691b2da8c36f6008",
+    "src/cuda_particles.cu": "f24f999aa5ae402a0eaccef300dceaa602e12fcaec252ef4a09679eb73978460",
+    "src/gpu_queries.cu": "7f18cb347d93e3a04257cafa251c336163a917533c40c6aef10cfbe99db67616",
+    "src/reference.cpp": "1eb177c3632f8f04e7e98fc7c6e4f41ceacb121799075cc9a80af3a33d569610",
+    "src/real_data.cpp": "e320b12f63e378a981d4a02e570a35420585668b6e742ad1466d7d03b69dd78b",
+    "src/workloads.cpp": "5565bf41b5b7bab57299a68c1f0e9f2ac1da5c4b8855dab42a874a9cdbc15461",
+    "src/queries.cpp": "b8aa4178a9dcea20fbc039192c931d3e284dfd59c54de87571e10ff598946d84",
+    "src/cuda.cu": "be04a5833991714407458b72447d79e6a84e501b1b820f44697eaf03d5fbc12a",
+    "src/benchmark.cpp": "c1780b35120bc852a3ba4ccd7f8e1797837257811b5c7c94deb631672a427da3",
+    "src/fixtures.cpp": "4a3961986ca5d123e4f346645ee51d2cd5b2ca307964c8f203ea8ce954625bad",
+    "src/tracking.cpp": "a0c5b4c461e4db3d2e77513764cfc38d0f134f4fa972de2e74527b38b4a705f0",
+    "src/demo.cpp": "7a981a75453b9268cb3d2bbda7b2a83a1a8efff6a67fee5d4d0289d91aff4851",
+    "include/roi/workloads.hpp": "2530868ca7c7b814bcb7b267fea9acf8c505286066bd12f1873522673c67ecd9",
+    "include/roi/tracking.hpp": "964c68cd9d5b91b47e321451b09ca179aa0d093414690951ba48fe3c075feb3d",
+    "include/roi/queries.hpp": "d3d66c1d97670c239db7612e36d87020e0e2b9894ead0394b0c5d961b189668a",
+    "include/roi/fixtures.hpp": "19663b7d634e07f5cd74c78dd1d758214b008630f2befdb81c3717d183720201",
+    "include/roi/gpu_queries.hpp": "f02c88bacaa04cb2c6c277d37e146c75735757567c7afdab0930de49a5fce116",
+    "include/roi/cuda.hpp": "cb6f1d13c8adcb906e1b051315c4a996295e71da58cb02001a7f50ee69900b33",
+    "include/roi/particle_io.hpp": "b449f09b5660c1c3efd25d399e9ba77effa90130517e8f613f9ae4651749a301",
+    "include/roi/reference.hpp": "33f455e45af6e835f5e4f5d888cc7535d66af7588a926de04f9f758f2ec5bbb3",
+    "include/roi/cache.hpp": "23ad6c14368f416d0d1319e9eb9b118fdc93e554c3ac447f709498bb3bdcbe88",
+    "include/roi/incremental.hpp": "72728480fba4bbb865e18fe4c9a252c4e010e3437edb963586eda12ec5d4879f"
+  },
+  "figures": [
+    {
+      "path": "benchmarks/figures/real-cache-costs.pdf",
+      "sha256": "7f1f0542c1a732dd06f91dea0254e74a15d43ba055d0b0264d64d5b2a4c2fa6d"
+    },
+    {
+      "path": "benchmarks/figures/real-cache-hits.pdf",
+      "sha256": "2e27bc13d28459c7f0829a36244449ab0ad4773ed1fa7d6ec759b399e960fd5a"
+    },
+    {
+      "path": "benchmarks/figures/real-cache-host-work.pdf",
+      "sha256": "83cf88da74aab4c9eae2b3148869fa0962e2316ccad8eb3e5a2d7635ce03a139"
+    },
+    {
+      "path": "benchmarks/figures/real-cache-memory.pdf",
+      "sha256": "b9dd4a109c6809de13bc121dc4f7af85861f93e870d015aba4df7e939ab3982a"
+    },
+    {
+      "path": "benchmarks/figures/real-cache-transfers.pdf",
+      "sha256": "fc6e0179f4aa3ec1b8ac18eb84403ec98ae76eb6b083ceb29315614d7cfb4ca8"
+    },
+    {
+      "path": "benchmarks/figures/real-evaluation-companion.pdf",
+      "sha256": "b48c98c005fbce1dbc8b74a12393c7a34e241aa972c7883099fde9d09f21379a"
+    },
+    {
+      "path": "benchmarks/figures/real-spatial-blocks.pdf",
+      "sha256": "23e365b0ddc0a785dac9030322d4588d8b21158eef5bdddce407fb7b1e249597"
+    },
+    {
+      "path": "benchmarks/figures/real-spatial-components.pdf",
+      "sha256": "e01a414ae753d3a5472b7fb879b3704584fae641e77258593da226d95315d4f3"
+    },
+    {
+      "path": "benchmarks/figures/real-spatial-preparation.pdf",
+      "sha256": "f40b7920244523eadc104348cfacc1e55bd8989cf4d1e146e190799276f97f41"
+    },
+    {
+      "path": "benchmarks/figures/rq1-construction.pdf",
+      "sha256": "e367563c2f3ad8764d2357e94a98804980c4b43247cd26e4435e9d1c9b37cdaa"
+    },
+    {
+      "path": "benchmarks/figures/rq1-particle-scaling.pdf",
+      "sha256": "89d4d8136be4463ea2189452e1d1e8d6401eb93f0b9dfde14e52c83cf052a9e2"
+    },
+    {
+      "path": "benchmarks/figures/rq1-real-particles.pdf",
+      "sha256": "cc67943c115bd1774af0bb7c4a25bace612257d99d5c9e68ca7063a2e12026ec"
+    },
+    {
+      "path": "benchmarks/figures/rq2-delta-cold.pdf",
+      "sha256": "3cf90622429026c21f30f6d2059532560cfab8a3ad6667f29c3f72259e7f1f8e"
+    },
+    {
+      "path": "benchmarks/figures/rq2-delta-telemetry.pdf",
+      "sha256": "b1ee7362a2fc5507b9e613f0d55d7defd0b916f0dedc260489335ca80497551b"
+    },
+    {
+      "path": "benchmarks/figures/rq2-delta.pdf",
+      "sha256": "1d79cb6031f40cd05b0526328bd0f6074447c20911a47289c7f1bc3b2216fdee"
+    },
+    {
+      "path": "benchmarks/figures/rq2-occupancy.pdf",
+      "sha256": "0d7baadd01eda24c565fa0950e59023a8f50dd413a9e244c51774b28aef12edb"
+    },
+    {
+      "path": "benchmarks/figures/rq2-topology-stress.pdf",
+      "sha256": "e5ec791748587cc7f4491b3bb1c1747dff19ee259c137084d32847815316982d"
+    },
+    {
+      "path": "benchmarks/figures/rq3-cache-capacities.pdf",
+      "sha256": "c5669c098b47eccc5ba6818714cbbd3c653efcebe233bceca6458693a1fa656b"
+    },
+    {
+      "path": "benchmarks/figures/rq3-cache-controls-hits.pdf",
+      "sha256": "03762b911a40853c45033da88c2a636f5fc18f11a293bb5893b6501bf97a350b"
+    },
+    {
+      "path": "benchmarks/figures/rq3-cache-controls-host-work.pdf",
+      "sha256": "5ba8cef8ef9c18b7f33c8b2c5f57248005f3ba8bbc9c34b6555f936d5a9d0235"
+    },
+    {
+      "path": "benchmarks/figures/rq3-cache-controls-memory.pdf",
+      "sha256": "1f9bf55474f5d475198f793224bb4a04a3e47d2f699cc5c033f51e7a2ad0b178"
+    },
+    {
+      "path": "benchmarks/figures/rq3-cache-controls-reads.pdf",
+      "sha256": "651f356f4c790a404f3f03d7254a0330c354e9fc4cb43d77c12e38be6ff55898"
+    },
+    {
+      "path": "benchmarks/figures/rq3-cache-controls-transfers.pdf",
+      "sha256": "0d10b5e12c1d022286dd431fe597fcee5a387d47aed27e95faffcbe6413d85e8"
+    },
+    {
+      "path": "benchmarks/figures/rq3-cache-controls-update.pdf",
+      "sha256": "6356bd3250355080e46bfe38de740ab89d74e2d8eca2702166d95dcbac64ef13"
+    },
+    {
+      "path": "benchmarks/figures/rq3-cache-hit-fractions.pdf",
+      "sha256": "c2c305e535106822fcc389252f0523e53dbc0e878ac3c78824017466bb3c0db9"
+    },
+    {
+      "path": "benchmarks/figures/rq3-cache-host-work.pdf",
+      "sha256": "5c3758542d13fc6f2de462b319e76844bc98e51d398af65da98f8ce5b1071c59"
+    },
+    {
+      "path": "benchmarks/figures/rq3-cache-memory-cold.pdf",
+      "sha256": "3a8ce673b6872a6a7406c0bad15888c2343e1a5221848b0da394ad2a81af1246"
+    },
+    {
+      "path": "benchmarks/figures/rq3-cache-memory-warm.pdf",
+      "sha256": "022ff0b35f2c28a531b69f5ae9034d2b075ec92b105bc0dc23b875165a745221"
+    },
+    {
+      "path": "benchmarks/figures/rq3-cache-page-reads.pdf",
+      "sha256": "7d75eda0dbf3577be36b95d2544bb7a6ecf97334395679fe33688cfdec4bd038"
+    },
+    {
+      "path": "benchmarks/figures/rq3-cache-transfers-cold-cold.pdf",
+      "sha256": "dbc4eff6c4cdf05b53aa58f3e95427b16790baa199b7fcc5f643872a98f2b026"
+    },
+    {
+      "path": "benchmarks/figures/rq3-cache-transfers-cold-steady.pdf",
+      "sha256": "ab90ee57b8c9d7219cb99a95b4d937a728bd7de36e5c8b472ec8bc844509c315"
+    },
+    {
+      "path": "benchmarks/figures/rq3-cache-transfers-warm-cold.pdf",
+      "sha256": "f0c7f7b3e723c36c017ccdabd8a610d4803da4fb2596d6d0875fc0bc6a5e1e13"
+    },
+    {
+      "path": "benchmarks/figures/rq3-cache-transfers-warm-steady.pdf",
+      "sha256": "0ce17a582f1f2193058d5b26f0678392490b190146bb1c5837ef8292c4b23d02"
+    },
+    {
+      "path": "benchmarks/figures/rq4-real-successors.pdf",
+      "sha256": "e7863a26b740fd8e5d52ebd17fb1492e259d8509b3b62e77f4c5bdf427c402ba"
+    },
+    {
+      "path": "benchmarks/figures/rq4-real-temporal-cold.pdf",
+      "sha256": "54b3bcb91971b3efe8c7174d174e732531b86f5212e9bb3e605fb616c4266c59"
+    },
+    {
+      "path": "benchmarks/figures/rq4-real-temporal.pdf",
+      "sha256": "d4657ca0f6967777a46ba033a82d2f90f333abc279491aef46cf46585a837fe3"
+    },
+    {
+      "path": "benchmarks/figures/rq4-spatial-compact-blocks.pdf",
+      "sha256": "438b5b3455c17b04f8a9ce6482ba13bdd2d0987cb19a81b9dcad839e6c9fc2c0"
+    },
+    {
+      "path": "benchmarks/figures/rq4-spatial-compact-components.pdf",
+      "sha256": "a49066a4bd8c6255b644b78b5ddf0856e28785727f08c225bda0c35426ea3f6c"
+    },
+    {
+      "path": "benchmarks/figures/rq4-spatial-fragmented-blocks.pdf",
+      "sha256": "445f75ef37490d28d3354e138694b81c36aba714e98e9294c7b5cb31891c91b1"
+    },
+    {
+      "path": "benchmarks/figures/rq4-spatial-fragmented-components.pdf",
+      "sha256": "fce924d431a7bc977ad52d483d19c8c7db5998f6a6361ab05a3aad7dafc3520c"
+    },
+    {
+      "path": "benchmarks/figures/rq4-spatial-preparation.pdf",
+      "sha256": "1f3227d21bf40602d0e173adaf66f1d4dd9c080c4d22b62a27aa97f2a1f738c6"
+    },
+    {
+      "path": "benchmarks/figures/rq4-temporal-cold.pdf",
+      "sha256": "a5eb04e3ef140262e9e519fbd31c255ae04ccb871a4f17c093d4b0bf40095bf5"
+    },
+    {
+      "path": "benchmarks/figures/rq4-temporal-maintenance.pdf",
+      "sha256": "b0e8ab5204267d68cf66c7df803b7b09485a4736008e54194b14ae2b84e14e66"
+    },
+    {
+      "path": "benchmarks/figures/rq4-temporal-successors.pdf",
+      "sha256": "d8f2f25c6abd01dce8dcffcdb2e0d82cd43f35ec1db548cf9d29d1f469a217fe"
+    }
+  ],
+  "limitations": [
+    "One device/toolchain and small uniform physics pilot; no physical convergence claim.",
+    "Historical source inventory is not the public repository identity.",
+    "Original raw inputs/logs are not distributed in this public snapshot.",
+    "Public export is not a new experiment or independent replication."
+  ],
+  "public_snapshot_validation": {
+    "date": "2026-12-04",
+    "cpu_ctest_passed": 8,
+    "analysis_unit_tests_passed": 25,
+    "particle_transport_fixture_passed": 1,
+    "cpu_smoke_campaign_tasks": 3,
+    "cpu_smoke_analysis_coverage_complete": true,
+    "fresh_cpu_compiler": "GNU 15.2.0",
+    "cuda_tests_rerun_for_publication": false,
+    "original_aggregate_numeric_cells_and_dimensions_unchanged": true,
+    "private_path_and_secret_scan_findings": 0,
+    "data_reader_fixture_tests_passed": 5
+  }
+}
